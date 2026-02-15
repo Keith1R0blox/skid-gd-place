@@ -1,11 +1,33 @@
 <img align="right" src="logo.svg" alt="GD Place Logo"/>
 
-# Event
-On 22<sup>nd</sup> November 2022, this website was used to allow 14,000 people to collaborate on a single Geometry Dash level. A video showcasing the things they built can be found [here](https://youtu.be/XZXZGOkJ92w). The final level was uploaded to Spu7Nix's Geometry Dash account - id: `86917672`
+# tutorial
+replace (INSERT FIREBASECONFIG HERE) with the firebase config on init.ts
+then add the info provided on .env
+then replace database URL on init.js , resetevent.cjs (both on scripts folder) and index.js (my-firebase-backend folder)
+then, use GDPLACE.json to import it into firebase's realtime database to edit the time and more important stuff
 
-# GD-Place
-GD-Place is a massive [r/place](https://en.wikipedia.org/wiki/R/place)-style collaborative [Geometry Dash](https://en.wikipedia.org/wiki/Geometry_Dash) level-editor. This website is built to be performant on both mobile and PC devices, and handles thousands of simultaneous users building together. The front end was created using Svelte, while the back end (authentication and server) was handled by Firebase. The history of the entire event, which includes all objects placed and deleted, and by who, was saved and can be found [here](https://github.com/Spu7Nix/gd-place-data).
-It was created by [@Spu7Nix](https://github.com/Spu7Nix), [@FlowVix](https://github.com/FlowVix) and [@DexterHill0](https://github.com/DexterHill0) with help from [@GDColon](https://github.com/GDColon).
 
-A high-resolution image of the full canvas is included with the code, called `full_canvas.tiff`.
+
+START THE GD SERVER USING THESE COMMANDS:
+
+npm run dev
+npm run backend
+
+
+EXPORT THE LEVEL USING THESE COMMANDS:
+cd scripts
+npm run exportGmd
+
+then use GDSM to encode https://github.com/artisticmclaren/GDSM
+
+timers:
+
+Global place cooldown: /editorState/placeTimer
+Global delete cooldown: /editorState/deleteTimer
+Event start (unix seconds): /editorState/eventStart
+Event end (unix seconds): /editorState/eventEnd
+Event lock flag: /editorState/eventEnded
+Edit enabled flag: /editorState/canEdit
+
+lastly, replace VITE_BACKEND_URL on init.ts using your backend URL and you're set! (if you want your website to be public)
 
