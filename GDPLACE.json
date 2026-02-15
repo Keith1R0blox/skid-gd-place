@@ -1,0 +1,108 @@
+{
+  "chunkObjectLimit": 100,
+  "chunks": {
+    "0,0": {
+      "-OlWHbJvd7Jhz7TV4DJB": "1889;225;15;0;0;1;50;ffffff;0;1;ffffff;0;1",
+      "-OlWNothsfpTZajvoDpv": "1876;405;225;0;0;1;50;ffffff;0;1;ffffff;0;1",
+      "-OlWNsmoKeFTTDEr4a_7": "1876;585;105;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    },
+    "17,0": {
+      "-OlWP3gnrsB7eDWWqUYP": "7;10515;225;0;0;1;50;ffffff;0;1;ffffff;0;1",
+      "-OlWP5fuSarR26z8SERW": "7;10515;255;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    },
+    "19,0": {
+      "-OlWAPZugU1q2L9dIXWb": "211;11655;0;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    },
+    "20,0": {
+      "-OlWAwE4TuMqsDOFl9Gs": "1;12105;345;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    },
+    "22,0": {
+      "-OlW9TUZdlAHD-uJ8IFF": "1825;13335;0;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    },
+    "24,0": {
+      "-OlW9VNzXin6ntIR55aG": "1825;14985;0;0;0;1;50;ffffff;0;1;ffffff;0;1",
+      "-OlWARyTmzCp29ysyoEk": "211;14625;0;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    },
+    "26,0": {
+      "-OlWA7wg2iLRaYchv_eU": "211;16005;0;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    },
+    "54,0": {
+      "-OlWQh3h7soEe33wDyot": "211;32985;255;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    },
+    "55,0": {
+      "-OlWQinSulW2Xiy9ZWZR": "211;33015;225;0;0;1;50;ffffff;0;1;ffffff;0;1",
+      "-OlWRptB0q35TGQfarU4": "7;33285;15;0;0;1;50;ffffff;0;1;ffffff;0;1",
+      "-OlWRt7TScdPM0NN0bk1": "7;33165;225;0;0;1;50;ffffff;0;1;ffffff;0;1",
+      "-OlWTnuH_2Lvt5abwsSv": "7;33165;255;0;0;1;50;ffffff;0;1;ffffff;0;1"
+    }
+  },
+  "countingDown": true,
+  "currentUserData": {
+    "data": {
+      "deleteTimer": 5,
+      "lastDeleted": 0,
+      "lastPlaced": 0,
+      "placeTimer": 1
+    }
+  },
+  "editorState": {
+    "canEdit": true,
+    "deleteTimer": 5,
+    "eventEnd": 1771162046,
+    "eventEnded": false,
+    "eventStart": 1771161986,
+    "placeTimer": 5
+  },
+  "eventEndTime": 1771153524561,
+  "eventEnded": false,
+  "history": {
+    "-OlWH0lPqNml5OIaqC7u": {
+      "chunk": "0,0",
+      "deletedBy": "123341f2f",
+      "key": "-OlWAz5mqfa6XC1S6Ekx",
+      "timeStamp": 1771158643213
+    }
+  },
+  "objectCount": {
+    "0,0": 3,
+    "17,0": 2,
+    "19,0": 1,
+    "20,0": 1,
+    "22,0": 1,
+    "24,0": 2,
+    "26,0": 1,
+    "54,0": 1,
+    "55,0": 4
+  },
+  "userCount": 1,
+  "userData": {
+    "iMZU7jz0cSMXa8QTqPjEwFM6YR52": {
+      "lastDeleted": 0,
+      "lastPlaced": 1771161994279,
+      "username": "123341f2f"
+    }
+  },
+  "userName": {
+    "123341f2f": {
+      "uid": "iMZU7jz0cSMXa8QTqPjEwFM6YR52"
+    }
+  },
+  "userPlaced": {
+    "-OlW9TUZdlAHD-uJ8IFF": "123341f2f",
+    "-OlW9VNzXin6ntIR55aG": "123341f2f",
+    "-OlWA7wg2iLRaYchv_eU": "123341f2f",
+    "-OlWAPZugU1q2L9dIXWb": "123341f2f",
+    "-OlWARyTmzCp29ysyoEk": "123341f2f",
+    "-OlWAwE4TuMqsDOFl9Gs": "123341f2f",
+    "-OlWHbJvd7Jhz7TV4DJB": "123341f2f",
+    "-OlWNothsfpTZajvoDpv": "123341f2f",
+    "-OlWNsmoKeFTTDEr4a_7": "123341f2f",
+    "-OlWP3gnrsB7eDWWqUYP": "123341f2f",
+    "-OlWP5fuSarR26z8SERW": "123341f2f",
+    "-OlWQh3h7soEe33wDyot": "123341f2f",
+    "-OlWQinSulW2Xiy9ZWZR": "123341f2f",
+    "-OlWRptB0q35TGQfarU4": "123341f2f",
+    "-OlWRt7TScdPM0NN0bk1": "123341f2f",
+    "-OlWTnuH_2Lvt5abwsSv": "123341f2f"
+  }
+}
